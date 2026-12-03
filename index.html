@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LibroNube: biblioteca digital para descubrir, guardar y organizar tus libros.">
+  <title>Inicio | LibroNube</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header>
+    <div class="header-contenido">
+      <p class="logo">LibroNube</p>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="login.html">Ingresar</a></li>
+          <li><a href="biblioteca.html">Mi biblioteca</a></li>
+        </ul>
+      </nav>
+      <button id="tema" type="button" aria-pressed="false">Cambiar a modo oscuro</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <h1>Tu biblioteca digital, siempre contigo</h1>
+    <p>
+      LibroNube te ayuda a descubrir nuevos libros, guardarlos en tu biblioteca personal
+      y llevar el control de tus lecturas, desde cualquier dispositivo.
+    </p>
+    <p>
+      <a class="btn" href="login.html">Crear mi cuenta</a>
+      <a class="btn btn-secundario" href="biblioteca.html">Ver mi biblioteca</a>
+    </p>
+
+    <section aria-labelledby="destacados">
+      <h2 id="destacados">Colecciones destacadas</h2>
+      <ul class="grid">
+        <li class="tarjeta">
+          <img src="img/libros-estante.jpg" alt="Estante de madera lleno de libros de distintos colores">
+          <div class="cuerpo">
+            <h3>Novelas y narrativa</h3>
+            <p>Historias para perderte durante horas, de clásicos a lanzamientos.</p>
+            <a href="biblioteca.html">Explorar novelas</a>
+          </div>
+        </li>
+        <li class="tarjeta">
+          <img src="img/lectura.jpg" alt="Persona sentada leyendo un libro en un lugar tranquilo">
+          <div class="cuerpo">
+            <h3>Lecturas del momento</h3>
+            <p>Lo que más están leyendo otros usuarios esta semana.</p>
+            <a href="biblioteca.html">Ver lecturas del momento</a>
+          </div>
+        </li>
+        <li class="tarjeta">
+          <img src="img/libro-abierto.jpg" alt="Libro abierto sobre una mesa de madera">
+          <div class="cuerpo">
+            <h3>Mi próxima lectura</h3>
+            <p>Guarda los libros que quieres leer y marca tu progreso.</p>
+            <a href="biblioteca.html">Armar mi lista</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="beneficios">
+      <h2 id="beneficios">¿Por qué LibroNube?</h2>
+      <ul>
+        <li>Accesible con teclado, lector de pantalla y modo oscuro.</li>
+        <li>Organiza tus libros por estado: por leer, leyendo y leído.</li>
+        <li>Diseño que se adapta a celular, tableta y computadora.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 LibroNube. Prototipo académico con pautas WCAG 2.2.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
