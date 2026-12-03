@@ -174,3 +174,22 @@ footer {
   h1 { font-size: 1.6rem; }
   .header-contenido { flex-direction: column; align-items: flex-start; }
 }
+/* ===== Biblioteca: radios, fieldset y botón eliminar ===== */
+fieldset {
+  border: 2px solid var(--borde);
+  border-radius: 8px;
+  padding: 1rem;
+}
+legend { font-weight: 700; padding: 0 .5rem; }
+.opcion label { font-weight: 400; display: flex; align-items: center; gap: .5rem; min-height: 44px; }
+input[type="radio"], input[type="checkbox"] {
+  width: 1.4rem;
+  height: 1.4rem;
+  min-height: auto;
+}
+.btn-eliminar {
+  background: transparent;
+  color: var(--error);
+  border-color: var(--error);
+}
+.etiqueta-estado { font-weight: 700; }
