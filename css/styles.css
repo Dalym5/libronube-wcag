@@ -1,0 +1,176 @@
+/* ===== Modo claro ===== */
+:root {
+  --bg: #fffdf8;
+  --superficie: #f3ece0;
+  --texto: #221c16;
+  --primario: #6b2d1a;
+  --primario-texto: #ffffff;
+  --borde: #5a4d42;
+  --error: #b00020;
+  --exito: #1b6e2f;
+}
+
+/* ===== Modo oscuro ===== */
+[data-tema="oscuro"] {
+  --bg: #15110e;
+  --superficie: #231c16;
+  --texto: #f5efe6;
+  --primario: #f2b48c;
+  --primario-texto: #1d1109;
+  --borde: #c9b8a6;
+  --error: #ff8a9b;
+  --exito: #7ddc92;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--texto);
+}
+
+/* ===== Saltar al contenido ===== */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--primario);
+  color: var(--primario-texto);
+  padding: .75rem 1rem;
+  z-index: 100;
+}
+.skip-link:focus { left: 1rem; top: 1rem; }
+
+/* ===== Foco visible ===== */
+:focus-visible {
+  outline: 3px solid var(--primario);
+  outline-offset: 3px;
+}
+
+/* ===== Encabezado y navegación ===== */
+header {
+  background: var(--superficie);
+  padding: 1rem;
+  border-bottom: 2px solid var(--borde);
+}
+.header-contenido {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo { font-size: 1.5rem; font-weight: 700; margin: 0; }
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+nav a {
+  display: inline-block;
+  padding: .6rem 1rem;
+  color: var(--texto);
+  text-decoration: underline;
+  border-radius: 6px;
+  min-height: 44px;
+}
+nav a[aria-current="page"] {
+  background: var(--primario);
+  color: var(--primario-texto);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* ===== Contenido ===== */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+h1 { font-size: 2rem; line-height: 1.2; }
+h2 { font-size: 1.5rem; margin-top: 2rem; }
+h3 { font-size: 1.25rem; }
+a { color: var(--primario); }
+
+/* ===== Botones ===== */
+.btn, button {
+  display: inline-block;
+  min-height: 44px;
+  min-width: 44px;
+  padding: .6rem 1.2rem;
+  font: inherit;
+  font-weight: 700;
+  background: var(--primario);
+  color: var(--primario-texto);
+  border: 2px solid var(--primario);
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn:hover, button:hover { filter: brightness(1.1); }
+.btn-secundario { background: transparent; color: var(--primario); }
+
+/* ===== Tarjetas ===== */
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  list-style: none;
+  padding: 0;
+}
+.tarjeta {
+  background: var(--superficie);
+  border: 2px solid var(--borde);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.tarjeta img { width: 100%; height: 180px; object-fit: cover; display: block; }
+.tarjeta .cuerpo { padding: 1rem; }
+
+/* ===== Formularios ===== */
+.campo { margin-bottom: 1.25rem; }
+label { display: block; font-weight: 700; margin-bottom: .35rem; }
+input, select, textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: .6rem;
+  font: inherit;
+  background: var(--bg);
+  color: var(--texto);
+  border: 2px solid var(--borde);
+  border-radius: 6px;
+}
+input[aria-invalid="true"], textarea[aria-invalid="true"] {
+  border-color: var(--error);
+}
+.ayuda { font-size: .95rem; margin: .25rem 0 0; }
+.error { color: var(--error); font-weight: 700; margin: .35rem 0 0; }
+.estado-ok { color: var(--exito); font-weight: 700; }
+
+/* ===== Pie ===== */
+footer {
+  background: var(--superficie);
+  border-top: 2px solid var(--borde);
+  padding: 1rem;
+  text-align: center;
+}
+
+/* ===== Movimiento reducido ===== */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 600px) {
+  h1 { font-size: 1.6rem; }
+  .header-contenido { flex-direction: column; align-items: flex-start; }
+}
